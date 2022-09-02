@@ -117,3 +117,6 @@
 # Other
 - need to clean up `config/urls.py`
 - are we not using the built in Django admin module?
+- `base.html` needs skip links
+- do we need a no-js fallback functionality? at least should provide an error if js fails
+ 
