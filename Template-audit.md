@@ -3,7 +3,7 @@
 ????
 - are we committed to bootstrap?
 -- if so, we should upgrade to Bootstrap 5
-- upgrade to FontAwesome 6?
+- upgrade to FontAwesome 6, use kit?
 - has CSS in `<head>`
 - inline styles???
 
@@ -113,3 +113,7 @@
 - tabulator and tagify files should be in `lib`
 - should be linted & prefixed
 - organize files/partials using SMACSS?
+
+# Other
+- need to clean up `config/urls.py`
+- are we not using the built in Django admin module?
