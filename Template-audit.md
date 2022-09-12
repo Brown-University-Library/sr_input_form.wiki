@@ -6,7 +6,6 @@
 - upgrade to FontAwesome 6, use kit?
 - has CSS in `<head>`
 - inline styles???
-
 ~~
 ## base.html
 - has CSS in `<head>`
@@ -32,6 +31,7 @@ _has been completely written for the new-flow/redesign_
 - okay we gotta have a master list of these libraries and what they're for
 - please do not start your open-on-load modal with an h5, you're making the screenreaders cry
 - do not love the hotlinked images, makes us dependent on external resources in a non-CDN way
+-- should probably put the TK images in `/static/img`, possibly as SVG or sprite
 - footer acknowledgements should be a template, it's been used at least twice so far
 -- should acknowledgements just be in the `base.html`?
 
