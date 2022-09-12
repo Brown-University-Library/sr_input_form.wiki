@@ -7,11 +7,14 @@
 - has CSS in `<head>`
 - inline styles???
 
+~~
 ## base.html
 - has CSS in `<head>`
 - uses absolute, not relative units
 - we might want to reconsider using jQuery; Bootstrap 5 is designed to be used without jQuery
 - maybe reconsider if/else flow of `{% if user_is_authenticated %} `in header -- start with assumption of anonymous user, else authenticated? might be more concise
+~~
+_has been completely written for the new-flow/redesign_
 
 ## browse.html
 - has CSS in `<head>`
@@ -22,6 +25,7 @@
 -- nb: this is true for many other templates, Bootstrap should probably be in base.html
 - has CSS in `<head>`
 - has a delete block TODO in HTML
+- *do we need this file if we have `login_form.html`?*
 
 ## browse_tabulator.html
 - oh we're so close to using SASS partials with this page-specific CSS file link!
@@ -29,6 +33,7 @@
 - please do not start your open-on-load modal with an h5, you're making the screenreaders cry
 - do not love the hotlinked images, makes us dependent on external resources in a non-CDN way
 - footer acknowledgements should be a template, it's been used at least twice so far
+-- should acknowledgements just be in the `base.html`?
 
 ## denormalized_document.html
 - I definitely need a human to explain this to me
@@ -70,9 +75,12 @@
 - `<script src="{% static 'js/editor/editor.relationships.adder.js' %}"></script>` YES
 
 ## redesign_base.html
+~~
 - there are ~two~ three versions of Bootstrap being loaded???
 - inline styles
 - `<ul class="nav">` should probably be a `nav` element
+~~
+- I am just going to rip this apart and use it as `base.html`
 
 ## redesign_citation.html
 - has CSS in `<head>`
@@ -83,6 +91,7 @@
 ## redesign_citations.html
 - has CSS in `<head>`
 - inline styles
+- * the language "Choose a source" is confusing, can someone unpack this for me?*
 
 ## search_results.html
 - loads Bootstrap again
